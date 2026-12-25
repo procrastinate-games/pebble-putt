@@ -7,5 +7,7 @@ permissions:
   contents: read
 jobs:
   publish:
-    uses: procrastinate-games/game-publisher/.github/workflows/publish.yml@v3
+    uses: procrastinate-games/game-publisher/.github/workflows/publish.yml@v8
+    with:
+      platform-ref: v8
     secrets: inherit

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pebble Putt</title>
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header>
+<h1><svg viewBox="0 0 52 50" fill="none"><ellipse cx="25" cy="38" rx="23" ry="10" fill="#abe44c"/><ellipse cx="21" cy="37" rx="8" ry="4" fill="#163a37"/><path d="M21 37V4" stroke="#fffbea" stroke-width="3" stroke-linecap="round"/><path d="M22 5L46 13L22 22" fill="#ff6551"/><circle cx="37" cy="34" r="5" fill="#fffdf3"/></svg>Pebble Putt</h1>
+<nav>
+<button id="retry"><svg viewBox="0 0 24 24"><path d="M4 10a8.3 8.3 0 1 1 1 7M4 4v6h6"/></svg></button>
+<button id="sound"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="on" d="M16 8q3 4 0 8m3-11q5 7 0 14"/><path id="off" d="m16 9 6 6m0-6-6 6"/></svg></button>
+<button id="globe" aria-label="Language / Язык" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg><span></span></button>
+</nav>
+</header>
+<section id="score">
+<div><small id="hole"></small><strong id="index"></strong></div>
+<div><small id="par"></small><strong id="goal"></strong></div>
+<div><small id="strokes"></small><strong id="count"></strong></div>
+</section>
+<aside id="toast" hidden aria-live="polite"></aside>
+<footer>
+<div id="tip">
+<svg viewBox="0 0 32 32"><circle cx="8" cy="24" r="4"/><path d="M14 18 26 6M16 6h10v10"/></svg>
+<span></span>
+</div>
+<div id="power" hidden><label></label><div><i></i></div><b></b></div>
+</footer>
+<article id="end" hidden>
+<section>
+<div class="medal"><svg viewBox="0 0 36 36"><path d="M11 5h14v10a7 7 0 0 1-14 0zM11 8H5q0 10 7 10M25 8h6q0 10-7 10M18 22v8m-6 0h12"/></svg></div>
+<h2></h2><p></p><div id="card"></div>
+<h3></h3>
+<button id="again"></button>
+</section>
+</article>
+<dialog id="language" aria-label="Language / Язык">
+<button lang="en">English</button><button lang="ru">Русский</button>
+</dialog>
+<script type="module" src="./src/main.js"></script>
+</body></html>

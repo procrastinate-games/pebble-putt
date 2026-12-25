@@ -1,29 +1,26 @@
 {
   "schemaVersion": 1,
-  "slug": "game-template",
-  "status": "draft",
-  "title": "Your game title",
-  "shortDescription": "A short invitation to play.",
-  "description": "Describe the player, goal, and main challenge in two or three sentences.",
+  "slug": "pebble-putt",
+  "status": "published",
+  "title": "Pebble Putt",
+  "shortDescription": "Six tiny greens, a pond full of koi and one very round pebble.",
+  "description": "Aim across six miniature gardens and roll a pebble into each glowing cup. Read the slope, bank off stone walls and thread your way past mossy rocks. Can you beat par in a single round?",
+  "lastModified": "2026-12-25",
   "primaryCategory": "Casual",
-  "categories": [
-    "Casual"
-  ],
-  "dimension": "2D",
+  "categories": ["Casual", "Sports"],
+  "dimension": "3D",
   "controls": [
-    "Describe keyboard controls.",
-    "Describe touch controls."
+    "Drag anywhere toward your target. Drag farther for more power and release to putt. Return to the start of the drag to cancel.",
+    "Use Left and Right to aim, Up and Down to change power and Space or Enter to putt. Hold Shift for fine adjustments. Escape cancels.",
+    "Tap the curved arrow or press R to retry a hole. Each unfinished hole costs seven strokes after six attempts."
   ],
   "languages": "English, Russian",
-  "saveNote": "Describe what is saved locally.",
-  "coverAlt": "Describe the game cover.",
+  "saveNote": "Your lowest round total, sound setting and language are saved in this browser when local storage is available.",
+  "coverAlt": "A white pebble lined up with a glowing cup on a stone-edged green in a koi pond.",
   "accent": "lime",
   "startQuery": "",
   "featured": false,
   "showSource": false,
-  "supportedDevices": [
-    "desktop",
-    "mobile"
-  ],
+  "supportedDevices": ["desktop", "mobile"],
   "useCustomDomain": true
 }

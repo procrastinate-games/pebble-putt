@@ -1,7 +1,8 @@
-node_modules/
 dist/
-.wrangler/
-.env*
-.dev.vars*
-playwright-report/
+node_modules/
+qa/
+.DS_Store
+output/
+artifacts/
+qa/
 test-results/

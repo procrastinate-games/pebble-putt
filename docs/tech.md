@@ -1,0 +1,2 @@
+# Technology
+Three.js WebGL2 and Vite, ES modules. Start from Game Creator threejs-3d. Use a fixed orthographic camera, light terrain physics and identical steps for prediction and play. Batch scenery geometry. Pointer and keyboard input, persistent local best, mute and locale. Test rules in Node and built game in Chromium with Playwright, including a 360px touch viewport. Produce a relative static build and an offline HTML copy.

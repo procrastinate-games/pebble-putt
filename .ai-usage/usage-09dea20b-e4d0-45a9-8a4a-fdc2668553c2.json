@@ -1,8 +1,8 @@
 {
   "schema": "game-ai-usage/report@2",
-  "report_id": "23bf42aa-fc12-4c09-8cd6-6d3d7749af70",
-  "repo": "procrastinate-games/game-template",
-  "date": "2026-11-18",
+  "report_id": "09dea20b-e4d0-45a9-8a4a-fdc2668553c2",
+  "repo": "procrastinate-games/pebble-putt",
+  "date": "2026-12-25",
   "accuracy": "unknown",
   "models": [
     {
